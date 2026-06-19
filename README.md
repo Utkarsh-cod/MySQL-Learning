@@ -82,7 +82,3 @@ B.Tech CSE (AI & ML)
 ABES Engineering College, Ghaziabad
 
 GitHub: https://github.com/Utkarsh-cod
-
----
-
-⭐ Feel free to explore the scripts and use them for learning and practice.
